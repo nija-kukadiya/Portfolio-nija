@@ -4,6 +4,6 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/Portfolio-nija/',
+  base: process.env.GITHUB_ACTIONS === 'true' ? '/Portfolio-nija/' : '/',
   plugins: [react(), tailwindcss()],
 })

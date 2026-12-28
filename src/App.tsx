@@ -23,7 +23,8 @@ import {
   Terminal,
   GraduationCap,
 } from 'lucide-react';
-import profileImg from '/nija_profile.jpg';
+const publicAsset = (path: string) => `${import.meta.env.BASE_URL}${path}`;
+const profileImg = publicAsset('nija_profile.jpg');
 
 export default function App() {
 
@@ -86,14 +87,14 @@ export default function App() {
   };
 
   const projects = [
-    { title: 'goFintel (UN)', category: 'enterprise', tag: 'Financial Intelligence Platform', desc: 'Next-generation financial intelligence platform developed with the UN to help identify and investigate suspicious financial activities related to money laundering and terrorist financing.', tech: ['React.js', 'TypeScript', 'Redux', 'REST APIs', 'Data Visualization'], url: 'https://www.un.org/counterterrorism/en/events/soft-launch-gofintel-software', image: '/Project_images/gofintel.jpg' },
-    { title: 'Kalshi', category: 'saas', tag: 'Prediction Market & Exchange', desc: 'Regulated prediction market and financial exchange to trade event contracts based on real-world events. Includes market discovery, real-time data, trading, and portfolio management.', tech: ['Next.js', 'TypeScript', 'Redux', 'REST APIs', 'Data Visualization'], url: 'https://kalshi.com', image: '/Project_images/kalshi.jpg' },
-    { title: 'CloudRemedy', category: 'enterprise', tag: 'Managed Cloud Services', desc: 'Managed cloud services platform providing Private Cloud, Cloud Backup, and Disaster Recovery solutions, featuring an online portal for service configuration and management.', tech: ['React.js', 'Redux', 'REST APIs'], url: '#', image: '/Project_images/cloudremedy.jpg' },
-    { title: 'VinoVoss', category: 'saas', tag: 'AI Wine Discovery Platform', desc: 'AI-powered virtual sommelier providing personalized wine suggestions, smart search, food pairings, tasting notes, and interactive quizzes.', tech: ['Next.js', 'Python', 'shadcn/ui', 'Tailwind CSS', 'Zod', 'Zustand'], url: 'https://vinovoss.com', image: '/Project_images/vinovoss.png' },
-    { title: 'Rentest.ai', category: 'analytics', tag: 'Real Estate Estimation Platform', desc: 'Data-driven rental price estimation platform providing fast, accurate rent estimates, comparable market rents, and detailed rent reports for real estate professionals.', tech: ['Next.js', 'Tailwind CSS', 'Redux', 'AWS Lambda'], url: 'https://rentest.ai', image: '/Project_images/rentest.png' },
-    { title: 'FairPrice E-Gift Voucher', category: 'enterprise', tag: 'Online Gifting Platform', desc: 'Online gifting platform by FairPrice in Singapore offering curated gifts and hampers. Designed and developed the e-Gift Voucher experience with a user-friendly interface for digital gift vouchers.', tech: ['Next.js'], url: 'https://www.gift.fairprice.com.sg', image: '/Project_images/fairprice-e-gift-voucher.jpg' },
-    { title: 'ArtBank (ARTDAI)', category: 'analytics', tag: 'Art Market Intelligence', desc: 'Art-market intelligence and analytics platform providing auction data, artist analytics, market indexes, and collection-management tools for art professionals.', tech: ['Next.js'], url: 'https://www.artd.ai', image: '/Project_images/artbank.png' },
-    { title: 'TourneyMaster', category: 'saas', tag: 'Sports Management Platform', desc: 'Sports tournament management platform for team registration, scheduling, brackets, game management, and communication for various sports.', tech: ['React.js'], url: 'https://www.tourneymaster.org', image: '/Project_images/tourneymaster.jpg' },
+    { title: 'goFintel (UN)', category: 'enterprise', tag: 'Financial Intelligence Platform', desc: 'Next-generation financial intelligence platform developed with the UN to help identify and investigate suspicious financial activities related to money laundering and terrorist financing.', tech: ['React.js', 'TypeScript', 'Redux', 'REST APIs', 'Data Visualization'], url: 'https://www.un.org/counterterrorism/en/events/soft-launch-gofintel-software', image: publicAsset('Project_images/gofintel.jpg') },
+    { title: 'Kalshi', category: 'saas', tag: 'Prediction Market & Exchange', desc: 'Regulated prediction market and financial exchange to trade event contracts based on real-world events. Includes market discovery, real-time data, trading, and portfolio management.', tech: ['Next.js', 'TypeScript', 'Redux', 'REST APIs', 'Data Visualization'], url: 'https://kalshi.com', image: publicAsset('Project_images/kalshi.jpg') },
+    { title: 'CloudRemedy', category: 'enterprise', tag: 'Managed Cloud Services', desc: 'Managed cloud services platform providing Private Cloud, Cloud Backup, and Disaster Recovery solutions, featuring an online portal for service configuration and management.', tech: ['React.js', 'Redux', 'REST APIs'], url: '#', image: publicAsset('Project_images/cloudremedy.jpg') },
+    { title: 'VinoVoss', category: 'saas', tag: 'AI Wine Discovery Platform', desc: 'AI-powered virtual sommelier providing personalized wine suggestions, smart search, food pairings, tasting notes, and interactive quizzes.', tech: ['Next.js', 'Python', 'shadcn/ui', 'Tailwind CSS', 'Zod', 'Zustand'], url: 'https://vinovoss.com', image: publicAsset('Project_images/vinovoss.png') },
+    { title: 'Rentest.ai', category: 'analytics', tag: 'Real Estate Estimation Platform', desc: 'Data-driven rental price estimation platform providing fast, accurate rent estimates, comparable market rents, and detailed rent reports for real estate professionals.', tech: ['Next.js', 'Tailwind CSS', 'Redux', 'AWS Lambda'], url: 'https://rentest.ai', image: publicAsset('Project_images/rentest.png') },
+    { title: 'FairPrice E-Gift Voucher', category: 'enterprise', tag: 'Online Gifting Platform', desc: 'Online gifting platform by FairPrice in Singapore offering curated gifts and hampers. Designed and developed the e-Gift Voucher experience with a user-friendly interface for digital gift vouchers.', tech: ['Next.js'], url: 'https://www.gift.fairprice.com.sg', image: publicAsset('Project_images/fairprice-e-gift-voucher.jpg') },
+    { title: 'ArtBank (ARTDAI)', category: 'analytics', tag: 'Art Market Intelligence', desc: 'Art-market intelligence and analytics platform providing auction data, artist analytics, market indexes, and collection-management tools for art professionals.', tech: ['Next.js'], url: 'https://www.artd.ai', image: publicAsset('Project_images/artbank.png') },
+    { title: 'TourneyMaster', category: 'saas', tag: 'Sports Management Platform', desc: 'Sports tournament management platform for team registration, scheduling, brackets, game management, and communication for various sports.', tech: ['React.js'], url: 'https://www.tourneymaster.org', image: publicAsset('Project_images/tourneymaster.jpg') },
     { title: 'MetadataWorks', category: 'enterprise', tag: 'Data Governance Platform', desc: 'Data management platform that helps organizations catalog, discover, and govern their data efficiently to make it FAIR. Features secure data access, reporting, and governance workflows.', tech: ['Next.js', 'Styled Components', 'Grommet', 'Redux'], url: 'https://metadataworks.ai', image: '' },
     { title: 'Slabstack', category: 'enterprise', tag: 'Sales & Business Management', desc: 'Cloud-based platform for concrete, aggregates, and asphalt producers offering CRM, dynamic pricing, quoting, and sales forecasting to streamline operations.', tech: ['Next.js', 'Golang', 'Tailwind CSS'], url: 'https://slabstack.com/', image: '' },
     { title: 'MY Visa USA', category: 'saas', tag: 'Visa & Immigration Platform', desc: 'Online visa and immigration consultation platform helping customers with applications, documentation, and interview preparation across countries like the USA, Canada, and the UK.', tech: ['Next.js'], url: 'https://myvisa-usa.com', image: '' },
@@ -183,7 +184,7 @@ export default function App() {
               <a href="#projects" className="px-6 py-3 text-sm font-medium rounded-md bg-[#111827] border border-[#1E293B] text-[#F8FAFC] hover:border-[#94A3B8] transition-colors">
                 View Projects
               </a>
-              <a href="/nija_kukadiya_resume.pdf" download="Nija_Kukadiya_Resume.pdf" className="px-6 py-3 text-sm font-medium rounded-md bg-[#111827] border border-[#1E293B] text-[#F8FAFC] hover:border-[#94A3B8] transition-colors flex items-center gap-2">
+              <a href={publicAsset('nija_kukadiya_resume.pdf')} download="Nija_Kukadiya_Resume.pdf" className="px-6 py-3 text-sm font-medium rounded-md bg-[#111827] border border-[#1E293B] text-[#F8FAFC] hover:border-[#94A3B8] transition-colors flex items-center gap-2">
                 <Download size={16} /> Resume
               </a>
               <div className="flex items-center gap-3 ml-2">
@@ -578,7 +579,7 @@ export default function App() {
             <p className="text-sm text-[#94A3B8] leading-relaxed mb-6">
               For a detailed breakdown of technical architecture, key achievements, and full professional experience, you can download the trusted PDF version below.
             </p>
-            <a href="/nija_kukadiya_resume.pdf" download="Nija_Kukadiya_Resume.pdf" className="inline-flex items-center gap-2.5 px-6 py-3 text-sm font-medium rounded-md bg-[#F97316] text-white hover:bg-[#EA580C] transition-colors shadow-lg shadow-[#F97316]/10">
+            <a href={publicAsset('nija_kukadiya_resume.pdf')} download="Nija_Kukadiya_Resume.pdf" className="inline-flex items-center gap-2.5 px-6 py-3 text-sm font-medium rounded-md bg-[#F97316] text-white hover:bg-[#EA580C] transition-colors shadow-lg shadow-[#F97316]/10">
               <Download size={16} /> Download Resume (PDF)
             </a>
           </div>
