@@ -184,7 +184,7 @@ export default function App() {
               <a href="#projects" className="px-6 py-3 text-sm font-medium rounded-md bg-[#111827] border border-[#1E293B] text-[#F8FAFC] hover:border-[#94A3B8] transition-colors">
                 View Projects
               </a>
-              <a href={publicAsset('nija_kukadiya_resume.pdf')} download="Nija_Kukadiya_Resume.pdf" className="px-6 py-3 text-sm font-medium rounded-md bg-[#111827] border border-[#1E293B] text-[#F8FAFC] hover:border-[#94A3B8] transition-colors flex items-center gap-2">
+              <a href={publicAsset('Nija_Resume.pdf')} download="Nija_Kukadiya_Resume.pdf" className="px-6 py-3 text-sm font-medium rounded-md bg-[#111827] border border-[#1E293B] text-[#F8FAFC] hover:border-[#94A3B8] transition-colors flex items-center gap-2">
                 <Download size={16} /> Resume
               </a>
               <div className="flex items-center gap-3 ml-2">
@@ -579,7 +579,7 @@ export default function App() {
             <p className="text-sm text-[#94A3B8] leading-relaxed mb-6">
               For a detailed breakdown of technical architecture, key achievements, and full professional experience, you can download the trusted PDF version below.
             </p>
-            <a href={publicAsset('nija_kukadiya_resume.pdf')} download="Nija_Kukadiya_Resume.pdf" className="inline-flex items-center gap-2.5 px-6 py-3 text-sm font-medium rounded-md bg-[#F97316] text-white hover:bg-[#EA580C] transition-colors shadow-lg shadow-[#F97316]/10">
+            <a href={publicAsset('Nija_Resume.pdf')} download="Nija_Kukadiya_Resume.pdf" className="inline-flex items-center gap-2.5 px-6 py-3 text-sm font-medium rounded-md bg-[#F97316] text-white hover:bg-[#EA580C] transition-colors shadow-lg shadow-[#F97316]/10">
               <Download size={16} /> Download Resume (PDF)
             </a>
           </div>
